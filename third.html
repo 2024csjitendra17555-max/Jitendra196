@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup of Python</title>
+    <link href="project.css" rel="stylesheet">
+    <meta name="viewport" 
+    content="width=device_width,
+    initial-scale=1.0">
+</head>
+<body>
+    <b><h1 align="center">&#128160;Way to set-up python in your PC</h1></b>
+    <div id="pageribbon">
+    
+    
+    <nav>
+       <b> <a href="index.html">Home </a>
+        <a href="second.html">About Python</a>
+        <a href="third.html">Installation & Setup</a>
+        <a href="fourth.html">Syntax & Variable</a>
+        <a href="fifth.html">Video Lecture</a>
+        <a href="contactus.html">Contact Us</a></b>
+    </nav>
+
+
+</div>
+<hr>
+    <h2>&#128311;Steps to Install Python </h2>
+    <h4>Step 1: Download Python
+First, download the official Python installer from the Python Software Foundation.
+<ol type="1">
+<li>Navigate to the official Python downloads page.</li>
+<li>The website will automatically detect your operating system. Click the download button to get the latest version for your platform (Windows, macOS, or Linux).</li></ol>
+<p>&#128313;For Windows</p>
+<ul type="circle">
+<li>On the Python downloads page, click the "Download Python 3.x.x" button for Windows.</li>
+<li>Run the downloaded .exe installer file.</li></ul>
+<p>&#128313;For macOS</p>
+<ul type="circle">
+<li>The site will provide a macOS 64-bit universal2 installer for modern Macs (Apple Silicon and Intel). Click the button to download the .pkg file.</li>
+<li>Open the downloaded file and follow the installer instructions.</li></ul>
+<p>&#128313;For Linux</p>
+<ul type="circle">
+<li>On many Linux distributions, Python comes pre-installed.</li>
+<li>To install or update Python, open your terminal and use the distribution's package manager. For example, on Ubuntu, run sudo apt-get update followed by sudo apt-get install python3.</li></ul>
+Step 2: Install Python
+When you run the installer, pay close attention to the following options to ensure a smooth installation.
+&#128313;For Windows
+<ol type="1">
+<li>Run the installer: Double-cli In the first installation window, check the box that says "Add python.exe to PATH". This step is critical as it allows you to run Python from your command line.</li>
+<li>Click "Install Now": Choose this option for a straightforward installation with the recommended default features.</li>
+<li>Confirm completion: Once the installation is complete, you may see an option to "Disable path length limit." It's generally a good idea to click this, as it prevents potential file path errors.</li></ol>
+Step 3: Verify the installation
+After the installation is finished, confirm that Python is correctly set up.
+<ol type="1">
+<li>Open your command line:</li>
+<ul type="circle">
+<li>On Windows, open Command Prompt or PowerShell by searching for "cmd" or "PowerShell" in the Start Menu.</li>
+<li>On macOS or Linux, open the Terminal application.</li></ul>
+<li>Check the version: Type python --version and press Enter. You should see the version number you just installed printed to the console.</li>
+<ul type="circle"><li>On some systems, you may need to use python3 --version instead.</li></ul></ol>
+Step 4: Set up a virtual environment (Recommended)
+A virtual environment is a best practice for managing project dependencies and keeping your projects isolated from each other.
+<ol type="1">
+<li>Create a new project folder: Use your file explorer to create a new folder for your project.</li>
+<li>Open a terminal inside your project folder.</li>
+<li>Create the virtual environment: Run the following command:</li>
+<ul type="circle">
+<li>Windows: python -m venv venv</li>
+<li>macOS / Linux: python3 -m venv venv</li></ul>
+<li>Activate the environment: This will direct any packages you install to your project's isolated environment.</li>
+<ul type="circle">
+<li>Windows: .\venv\Scripts\activate</li>
+<li>macOS / Linux: source venv/bin/activate</li></ul>
+<li>Confirm activation: Your command line prompt will now show the name of your virtual environment, indicating it is active.</li></ol>
+Step 5: Install a code editor and extensions. <br>
+While Python comes with its own basic editor (IDLE), a modern code editor offers better features. Visual Studio Code (VS Code) is a popular choice.
+<ol type="1">
+<li>Download and install VS Code: Get it from the official Visual Studio Code website.</li>
+<li>Install the Python extension:</li>
+<ul type="circle">
+<li>Open VS Code and navigate to the Extensions view by clicking the square icon on the left sidebar.</li>
+<li>Search for "Python" and click the "Install" button on the extension published by Microsoft.</li></ul></ol>
+Step 6: Write and run your first Python script
+Now you're ready to test your setup with a simple script.
+<ol type-="1">
+<li>Open your project folder in VS Code by navigating to File > Open Folder....</li>
+<li>Create a new file: In the Explorer view, create a new file named hello.py.</li>
+<li>Write the code: Add the following line to the file:</li>
+<img src="picture1/op.png" alt="image" style="max-width: 100%; height: auto;">
+<li>Run the script:</li>
+<ul type="circle">
+<li>Make sure your virtual environment is active in the terminal.</li>
+<li>Go to Terminal > New Terminal to open an integrated terminal in VS Code.</li>
+<li>Type python hello.py and press Enter. The message "Hello, Python!" will appear in the terminal.</li></ul></ol></h4>
+</body>
+</html>

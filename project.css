@@ -1,0 +1,287 @@
+body {
+  background-color: #FFFDE7;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+
+#logodiv {
+  width: 90px;
+  height: 90px;
+  margin: 20px;
+}
+
+#logodiv img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+#headingdiv {
+  margin-left: 200px;
+  margin-top: -100px;
+}
+
+@media (max-width: 768px) {
+  #headingdiv {
+    margin: 0;
+    text-align: center;
+  }
+}
+
+
+#pageribbon {
+  background: #e6d3b3;
+  border-radius: 10px;
+  color: #8d6125;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#pageribbon a {
+  color: #8d6125;
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding: 10px 45px;
+  transition: all 0.3s ease;
+}
+
+#pageribbon a:hover,
+#pageribbon a:focus {
+  background: #f5d6a6;
+  color: #473416;
+  border-radius: 8px;
+}
+
+
+.video-container {
+  position: relative;
+  height: 72vh;
+  overflow: hidden;
+}
+
+video#bgVideo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+#contactus {
+  background-color: antiquewhite;
+  padding-bottom: 40px;
+}
+
+#contact {
+  background-color: antiquewhite;
+  text-align: center;
+  font-size: 25px;
+  padding: 10px;
+}
+
+#photo{
+  text-align: center;
+  margin: 20px auto;
+  background-color: #faebd7;
+  border-radius: 10px;
+  padding: 10px;
+  
+}
+#table {
+  text-align: center;
+  margin: 20px auto;
+  background-color: #faebd7;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: -260px;
+}
+
+#photo img {
+  margin-left: -800px;
+  
+    width: 180px;
+  height: 220px;
+  max-width: 850px;
+  border-radius: 10px;
+}
+#table img {
+  margin-left: 500px;
+
+    width:800px;
+  height: 220px;
+  max-width: 850px;
+  border-radius: 10px;
+}
+
+
+#content {
+  background-color: antiquewhite;
+  padding: 20px;
+}
+
+#text {
+  margin-left: 100px;
+}
+
+
+@media (max-width: 1024px) {
+  #pageribbon a {
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  #pageribbon {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #pageribbon a {
+    padding: 10px;
+    font-size: 1rem;
+  }
+
+  #logodiv, #headingdiv {
+    text-align: center;
+    margin: 10px auto;
+  }
+
+  #text {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  #pageribbon a {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  #headingdiv h1 {
+    font-size: 1.4rem;
+  }
+}
+/* Popup Login Styling */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.popup-content h2 {
+  margin-bottom: 15px;
+}
+
+.popup-content input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.popup-content button {
+  background: #8d6125;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.popup-content button:hover {
+  background: #a67b4d;
+}
+/* Footer Styling */
+#footer {
+  background-color: #e6d3b3;
+  color: #473416;
+  padding: 30px 20px 10px;
+  border-top: 3px solid #8d6125;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer-content h3,
+.footer-content h4 {
+  color: #8d6125;
+  margin-bottom: 10px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-center ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-center ul li {
+  margin: 8px 0;
+}
+
+.footer-center ul li a {
+  text-decoration: none;
+  color: #473416;
+  transition: color 0.3s ease;
+}
+
+.footer-center ul li a:hover {
+  color: #8d6125;
+}
+
+.social-icons a img {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  border-top: 1px solid #bda77b;
+  padding-top: 10px;
+}

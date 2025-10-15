@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="project.css" rel="stylesheet">
+    <meta name="viewport" 
+    content="width=device_width,
+    initial-scale=1.0">
+</head>
+<body >
+    <div id="logodiv">
+       <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="image" width="120"height="100">
+    </div>
+     <div id="headingdiv">
+    <h2><b> Welcome to Python Basic
+    Tutorial - Your Gateway to
+Programming Excellence <pre>                    Start Your Python Journey Today</pre></b></h2>
+</div>
+    <div id="pageribbon">
+   
+    <nav>
+       <b> <a href="index.html"><font size="4px">Home</font> </a>
+        <a href="second.html"><font size="4px">About Python</font></a>
+        <a href="third.html"><font size="4px">Installation & Setup</font></a>
+        <a href="fourth.html"><font size="4px">Syntax & Variable</font></a>
+        <a href="fifth.html"><font size="4px">Video Lecture</font></a>
+        <a href="contactus.html"><font size="4px">Contact Us</font></a></b>
+    </nav>
+
+
+</div>
+<hr>
+    <div class="video-container">
+  <video autoplay muted loop id="bgVideo">
+    <source src="video/789.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+ 
+<!-- Popup Login Form -->
+<div id="popupForm" class="popup">
+  <div class="popup-content">
+    <h2>Login</h2>
+    <form id="loginForm" method="" action="">
+      <input type="text" name="username" placeholder="Enter Username" required><br>
+      <input type="mail" name="gmail" placeholder="Enter gmail" required><br>
+      <input type="text" name="phone" placeholder="Enter Number" required><br>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  // Show popup on page load
+  window.onload = () => {
+    document.getElementById("popupForm").style.display = "flex";
+  };
+
+  // Hide popup after successful login
+  document.getElementById("loginForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    // Simulate login success (you can change this to real backend check)
+    alert("Login Successful!");
+    document.getElementById("popupForm").style.display = "none";
+  });
+</script>
+
+<footer id="footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <h3>Python Basic Tutorial</h3>
+      <p>Learn Python from the basics to advanced — simple, clear, and free.</p>
+    </div>
+
+    <div class="footer-center">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="second.html">About Python</a></li>
+        <li><a href="third.html">Setup</a></li>
+        <li><a href="fourth.html">Syntax</a></li>
+        <li><a href="fifth.html">Video</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/jitendra__saini99?igsh=dm9vNzNvaWhxbGtq"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://www.linkedin.com/in/jitendra-saini-a263a2330?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="Linkedin"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Python Basic Tutorial | Designed by Jitendra Saini</p>
+  </div>
+</footer>
+ </body>
+</html>
